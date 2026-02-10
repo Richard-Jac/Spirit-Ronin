@@ -1,0 +1,15 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+.gradle/
+.vscode/
+.DS_Store
+[Ll]ogs/
+.vs/
+*.csproj
+*.sln
+samurai_BurstDebugInformation_DoNotShip/
+
